@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – KaolaTerminal</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f0f0f;
+      color: #d4d4d4;
+      line-height: 1.7;
+      padding: 40px 20px 80px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    h1 { font-size: 2rem; font-weight: 700; color: #f5f0e8; margin-bottom: 6px; }
+    .subtitle { font-size: 0.9rem; color: #888; margin-bottom: 48px; }
+    h2 { font-size: 1.1rem; font-weight: 600; color: #f5a623; margin: 36px 0 10px; }
+    p, li { font-size: 0.95rem; color: #b0b0b0; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #f5a623; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .badge {
+      display: inline-block;
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-top: 12px;
+      font-size: 0.85rem;
+      color: #888;
+    }
+    hr { border: none; border-top: 1px solid #1e1e1e; margin: 40px 0; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">KaolaTerminal &nbsp;·&nbsp; Effective date: March 17, 2026 &nbsp;·&nbsp; Last updated: March 17, 2026</p>
+
+    <p>KaolaTerminal ("the App") is a professional SSH terminal client for iPhone and iPad. This policy explains what data the App accesses, how it is used, and where it is stored.</p>
+
+    <h2>1. Data We Collect</h2>
+    <p>KaolaTerminal does <strong>not</strong> collect, transmit, or share any personal data with the developer or any third party. All information entered into the App stays on your device.</p>
+
+    <h2>2. Data Stored on Your Device</h2>
+    <ul>
+      <li><strong>SSH credentials</strong> (passwords, private keys) — stored exclusively in the iOS Keychain with <code>WhenPasscodeSetThisDeviceOnly</code> protection. Never written to disk in plaintext.</li>
+      <li><strong>Host profiles &amp; settings</strong> (hostnames, usernames, tmux presets, quick commands) — stored in the app's Application Support folder. Not backed up to iCloud.</li>
+      <li><strong>Feishu API credentials</strong> (if configured by the user) — stored in the iOS Keychain. The developer does not provide or have access to these credentials.</li>
+    </ul>
+
+    <h2>3. Microphone &amp; Speech Recognition</h2>
+    <p>The App requests microphone access only when you use the voice input feature. Audio is processed in one of two ways, based on your settings:</p>
+    <ul>
+      <li><strong>Apple Speech Recognition (default)</strong> — processed by Apple's on-device or server-side speech framework. Subject to <a href="https://www.apple.com/legal/privacy/" target="_blank">Apple's Privacy Policy</a>.</li>
+      <li><strong>Feishu Speech API (optional, user-configured)</strong> — audio is sent to Feishu's (Lark) speech recognition servers using credentials you supply. Subject to <a href="https://www.feishu.cn/privacy" target="_blank">Feishu's Privacy Policy</a>.</li>
+    </ul>
+    <p>Audio recordings are used solely to produce text and are not stored by the App.</p>
+
+    <h2>4. Network Connections</h2>
+    <p>The App initiates SSH connections only to servers you explicitly configure. No data is sent to the developer's servers. The App has no analytics, crash reporting, or advertising SDKs.</p>
+
+    <h2>5. Analytics &amp; Tracking</h2>
+    <p>KaolaTerminal contains <strong>no analytics, no tracking, and no advertising</strong>. We do not use any third-party SDKs for user behavior monitoring.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>The App is intended for developers and system administrators. We do not knowingly collect information from children under 13.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>We may update this policy to reflect changes to the App. The "Last updated" date at the top of this page will be revised accordingly. Continued use of the App constitutes acceptance of the updated policy.</p>
+
+    <h2>8. Contact</h2>
+    <p>Questions or concerns? Open an issue on <a href="https://github.com/KaolaBrother" target="_blank">GitHub</a> or reach out via the App Store listing.</p>
+
+    <hr />
+    <div class="badge">
+      KaolaTerminal &nbsp;·&nbsp; Developer: KaolaBrother &nbsp;·&nbsp; Platform: iOS / iPadOS
+    </div>
+  </div>
+</body>
+</html>
